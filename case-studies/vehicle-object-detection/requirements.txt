@@ -1,0 +1,10 @@
+pandas>=2.0
+pillow>=10.0
+pytest>=7.4
+
+# Required only for TFRecord generation (write_tfrecords / create_tf_example):
+# tensorflow>=2.13
+
+# Required only for pipeline_config.py, and not pip-installable on its own —
+# see case study README "Production Evolution" for setup steps:
+# tensorflow/models research (Object Detection API), built with protoc
